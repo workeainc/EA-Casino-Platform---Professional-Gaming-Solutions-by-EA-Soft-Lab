@@ -5,7 +5,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>Casino</title>
+        <title>EA Casino Platform - Professional Gaming Solutions by EA Soft Lab</title>
 
         <!-- Fonts -->
         <link href="https://fonts.googleapis.com/css?family=Nunito:200,600" rel="stylesheet" type="text/css">
@@ -85,8 +85,10 @@
 
             <div class="content" style="color: orangered;">
                 <div class="title m-b-md">
-                    Welcome to online casino!
-                    <div style="font-size: 60%">Please log in to start playing</div> 
+                    🎰 EA Casino Platform
+                    <div style="font-size: 60%">Professional Gaming Solutions by EA Soft Lab</div>
+                    <div style="font-size: 40%">A sister concern of EA Inc.</div>
+                    <div style="font-size: 50%; margin-top: 20px;">Please log in to start playing</div> 
                 </div>                
             </div>
         </div>

@@ -1,7 +1,7 @@
 {
-    "name": "laravel/laravel",
-    "description": "The Laravel Framework.",
-    "keywords": ["framework", "laravel"],
+    "name": "easoftlab/casino-platform",
+    "description": "Professional Casino Gaming Platform by EA Soft Lab - A sister concern of EA Inc.",
+    "keywords": ["casino", "gaming", "blackjack", "slots", "laravel", "vue", "easoftlab"],
     "license": "MIT",
     "type": "project",
     "require": {

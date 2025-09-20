@@ -7,7 +7,7 @@
     <!-- CSRF Token -->
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>Casino</title>
+    <title>EA Casino Platform - Professional Gaming Solutions by EA Soft Lab</title>
 
     <!-- Scripts -->
     <script src="{{ asset('js/app.js') }}" defer></script>
@@ -30,7 +30,7 @@
     <div id="app">
         <nav class="navbar navbar-expand-md navbar-light navbar-laravel" style="background: url(img/fon3.png)">
             <div class="container">
-                <a class="navbar-brand" style="color: orangered; font-size: 150%" href="{{ url('/') }}">Casino</a>
+                <a class="navbar-brand" style="color: orangered; font-size: 150%" href="{{ url('/') }}">EA Casino</a>
                 <a class="navbar-brand" style="color: orangered; font-size: 150%; margin-left: 13px;" href="{{ url('/home') }}">Home</a>
                 <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="{{ __('Toggle navigation') }}">
                     <span class="navbar-toggler-icon"></span>
